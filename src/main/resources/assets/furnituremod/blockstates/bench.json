@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "furnituremod:block/bench"
+    },
+    "facing=south": {
+      "model": "furnituremod:block/bench",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "furnituremod:block/bench",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "furnituremod:block/bench",
+      "y": 270
+    }
+  }
+}

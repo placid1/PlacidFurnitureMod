@@ -10,7 +10,7 @@ import org.jetbrains.annotations.Nullable;
 
 public class BenchBlock extends HorizontalDirectionalBlock {
 
-    public static final MapCodec<BenchBlock> CODEC = simpleCodec(BenchBlock::new)
+    public static final MapCodec<BenchBlock> CODEC = simpleCodec(BenchBlock::new);
 
     public BenchBlock(Properties pProperties) {
         super(pProperties);
